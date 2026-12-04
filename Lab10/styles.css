@@ -1,0 +1,42 @@
+body {
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    background-color: #e2d7d7;
+    color: #222222;
+    margin: 0;
+    background-image: url("download.png");
+    background-size: 350px 250px;
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+
+header {
+    background-color: #315b70;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+nav a:hover {
+    text-decoration: underline;}
+nav {
+    background-color: #b6bdc0;
+    text-align: center;
+    padding: 15px;}
+
+nav a {
+    margin: 20px;
+    text-decoration: none;}
+
+
+main {
+     max-width: 900px;
+    margin: 25px auto;
+    padding: 10px;
+    line-height:1.5;
+}
+
+a {
+    color: #174f70;
+}
+
+
+

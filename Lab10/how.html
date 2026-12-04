@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruby Annotation - How is it used?</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Ruby Annotation</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">What is it?</a>
+        <a href="why.html">Why is it important?</a>
+        <a href="how.html" aria-current="page">How is it used?</a>
+        <a href="sources.html">Sources</a>
+    </nav>
+
+    <main>
+        <h2>How is it used?</h2>
+
+        <p>To use ruby text, first write the ruby tag. Put the main text inside it. Then use the rt tag for the small text. 
+            Here is a simple example: WWW = world wide web. Everything has to stay inside the ruby tag so the browser knows
+             the small text belongs to that word. Example;   </p>
+             
+        <p>The rp tags add brackets for older browsers. They are useful because some older browsers do not show ruby text properly. 
+                If a browser does not support ruby, the brackets will appear around the small text to separate it from the main word. 
+                This ensures the reader can still understand what the note means even on outdated software.</p>
+
+        <p>CSS can change how ruby text looks. The ruby standard does not decide that part. For example, I can use CSS to change
+            the size of the main text and the color of the small text. In my styles.css file, I wrote a rule for the ruby tag and a rule for the rt tag.</p>
+    </main>
+</body>
+</html>
