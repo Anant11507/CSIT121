@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book an Appointment - CircuitWorks</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+
+  <header>
+    <img src="images/logo.png" alt="CircuitWorks Repair and Tech logo with a blue gear and circuit lines">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="appointments.html" aria-current="page">Appointments</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Book an Appointment</h1>
+
+    <div class="two-columns">
+
+      <section>
+        <h2>Tell us what's wrong</h2>
+        <form>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email">
+
+          <label for="device">Type of device</label>
+          <select id="device" name="device">
+            <option>Laptop</option>
+            <option>Phone</option>
+            <option>Tablet</option>
+             <option>Other</option>
+          </select>
+
+          <label for="problem">What's the problem?</label>
+          <textarea id="problem" name="problem" rows="5"></textarea>
+
+          
+
+          <p><button class="button" type="submit">Send Request</button></p>
+        </form>
+      </section>
+      <section>
+        
+
+        <h2>What to bring</h2>
+        <ul>
+          <li>Your charger</li>
+          <li>Any passwords we might need</li>
+          <li>Proof of purchase if you have it</li>
+        </ul>
+      </section>
+      
+
+    </div>
+  </main>
+
+  <footer>
+    <p>CircuitWorks Repair and Tech Services</p>
+    <p>4260 CLydesdale Avenur, Baltimore, MD | (443) 123-4567 | help@circuitworks.example</p>
+  </footer>
+
+</body>
+</html>
