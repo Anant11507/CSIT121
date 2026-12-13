@@ -1,0 +1,143 @@
+body {
+  font-family: 'Times New Roman', Times, serif, sans-serif;
+  background-color: rgb(242, 242, 242); 
+  color: rgb(36, 74, 115); 
+  margin: 0;
+  line-height:1.5;
+}
+
+header {
+  background-color: rgb(158, 222, 195); 
+  padding: 10px;
+  text-align: center;
+}
+
+header img {
+  height: 100px;
+}
+
+nav a {
+  display: block;
+  text-decoration: none;
+  padding: 10px;
+  font-weight: bold;
+  color: rgb(36, 74, 115); 
+}
+
+main {
+  padding: 15px;
+}
+
+nav a:hover,      
+
+
+footer {
+  background-color: rgb(36, 74, 115); 
+  color: white; 
+  text-align: center;
+  padding: 10px;
+}
+
+
+.banner {
+  background-color: rgb(36, 74, 115); 
+  color: white; 
+  text-align: center;
+  padding: 40px 15px;
+}
+
+.services-banner {
+  background-color: white;
+  background-image: url("images/IMG_12227.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 200px;
+  padding: 20px;
+}
+
+.button {
+  display: inline-block;
+  background-color: rgb(244, 194, 122); 
+  font-size: 20px;
+  padding: 15px 20px;
+  border-radius: 5px;
+}
+
+article {
+  background-color: white;
+  border-top: 5px solid rgb(74, 144, 217); 
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+
+aside {
+  background-color: rgb(158, 222, 195); 
+  color: rgb(36, 74, 115);
+  padding: 10px 15px;
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: rgb(242, 242, 242); 
+}
+
+caption {
+  font-weight: bold;
+  text-align: left;
+  padding: 1px;
+}
+
+th, td {
+  border: 1px solid rgb(74, 144, 217);
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: rgb(36, 74, 115);
+  color: white; 
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input {
+  width: 80%;
+  padding: 10px;}
+
+  select {
+  width: 80%;
+  padding: 10px;}
+textarea {
+  width: 80%;
+  padding: 10px;
+}
+
+@media (min-width: 800px) {
+
+  nav {
+    display: flex;
+    justify-content: center;
+  }
+
+  main {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .two-columns {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .two-columns > * {
+    flex: 1;
+  }
+
+}
